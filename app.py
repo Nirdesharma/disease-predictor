@@ -6,7 +6,7 @@ from pathlib import Path
 
 # ── Page Config ──────────────────────────────────────────────
 st.set_page_config(
-    page_title="Disease Prediction System",
+    page_title="Disease Prediction Model",
     page_icon="🩺",
     layout="wide",
     initial_sidebar_state="expanded",
@@ -24,8 +24,8 @@ st.markdown("""
     [data-testid="stSidebar"] * { color: white !important; }
 
     .main-title {
-        font-size: 2.4rem;
-        font-weight: 800;
+        font-size: 2.8rem;
+        font-weight: 600;
         color: #1a3c5e;
         text-align: center;
     }
@@ -33,21 +33,21 @@ st.markdown("""
     .sub-title {
         text-align: center;
         color: #6c757d;
-        margin-bottom: 2rem;
+        margin-bottom: 2.2rem;
     }
 
     .card {
         background: white;
-        border-radius: 16px;
-        padding: 1.5rem;
-        box-shadow: 0 4px 20px rgba(0,0,0,0.07);
+        border-radius: 18px;
+        padding: 1.8rem;
+        box-shadow: 0 6px 24px rgba(0,0,0,0.07);
         margin-bottom: 1.5rem;
     }
 
     .result-box {
         background: linear-gradient(135deg, #0d6efd, #0099cc);
-        border-radius: 16px;
-        padding: 2rem;
+        border-radius: 18px;
+        padding: 2.2rem;
         text-align: center;
         color: white;
     }
@@ -55,7 +55,7 @@ st.markdown("""
     div[data-testid="stButton"] > button {
         background: linear-gradient(135deg, #0d6efd, #0099cc);
         color: white;
-        border-radius: 10px;
+        border-radius: 10.5px;
         width: 100%;
         font-weight: bold;
     }
